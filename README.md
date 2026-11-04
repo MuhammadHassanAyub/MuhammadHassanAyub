@@ -11,8 +11,8 @@
 ## 👨‍💻 About Me
 
 - 🎓 Software Engineering Student
-- 💻 Passionate about Software Engineering
-- 🚀 Strong foundation in **C++** and **Web Development**
+- 💻 Passionate about Software Engineering , currently nurding out
+- 🚀 Strong foundation in **Software Engineering** and **Web Development**
 - 🧠 Interested in Object-Oriented Programming and Problem Solving
 - 🌱 Currently learning  **JavaScript**,**Note.js**, and **SQL**
 - 🎯 Goal: Become a Full-Stack Software Engineer
@@ -72,7 +72,7 @@
 
 🔹 Mafia Network Tracking System
 
-🔹 
+🔹 Hack the System ,Hacker Terminal
 
 > More projects are coming as I continue learning and building.
 
