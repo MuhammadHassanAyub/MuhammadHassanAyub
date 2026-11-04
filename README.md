@@ -11,7 +11,7 @@
 ## 👨‍💻 About Me
 
 - 🎓 Software Engineering Student
-- 💻 Passionate about Software Engineering , currently nurding out
+- 💻 Passionate about Software Engineering 
 - 🚀 Strong foundation in **Software Engineering** and **Web Development**
 - 🧠 Interested in Object-Oriented Programming and Problem Solving
 - 🌱 Currently learning  **JavaScript**,**Note.js**, and **SQL**
