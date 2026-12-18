@@ -68,6 +68,8 @@
 
 🔹 Portfolio Website
 
+🔹 Nova Ai Assistant
+
 🔹 Encryption and Decryption System
 
 🔹 Mafia Network Tracking System
