@@ -6,12 +6,6 @@
 
 ---
 
-<p align="center">
-  <a href="https://linkedin.com/in/muhammad-hassan-ayub-a632453b3"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:muhammadhassanayub7@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://instagram.com/YOUR_INSTAGRAM_USERNAME"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-  <img src="https://img.shields.io/badge/Discord-muhammadhassanayub__01119-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
-</p>
 
 ---
 
@@ -51,7 +45,9 @@
 ### Currently Learning
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js"/>
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,python" alt="Node.js, Python"/>
+</p>
 </p>
 
 ---
@@ -110,20 +106,6 @@
 - [ ] Land a Software Engineering internship
 
 ---
-
-## 📊 GitHub Stats (Sample Data)
-
-<p align="center">
-  <img src="./sample-stats.svg" alt="Sample GitHub stats and streak, not real activity" width="600"/>
-</p>
-
----
-
-## 💬 Favorite Quote
-
-> "Great software isn't built in a day; it's built one commit at a time."
-
-<p align="center">⭐ Thanks for visiting my profile! ⭐</p>
 
 
 ## 👨‍💻 About Me
@@ -207,36 +189,23 @@
 - ✔ Land a Software Engineering Internship
 
 ---
-
- <h1>📊 GitHub Stats</h1> 
-
- <p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight"/>
-
-</p> -->
-## CONNECT WITH ME
+### CONTRIBUTION ACTIVITY
 
 <p align="center">
-  <a href="https://linkedin.com/in/muhammad-hassan-ayub-a632453b3">
-    <img src="https://skillicons.dev/icons?i=linkedin" width="45" alt="LinkedIn"/>
-  </a>
-  &nbsp;&nbsp;
-  <a href="mailto:muhammadhassanayub7@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" width="45" alt="Gmail"/>
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://instagram.com/muhammad_hassan_ayub7">
-    <img src="https://skillicons.dev/icons?i=instagram" width="45" alt="Instagram"/>
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://discord.gg/muhammadhassanayub_01119">
-    <img src="https://skillicons.dev/icons?i=discord" width="45" alt="Discord"/>
-  </a>
+  <img
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=MuhammadHassanAyub&bg_color=0D1117&color=38BDF8&line=6366F1&point=FFFFFF&area=true&hide_border=true"
+    width="100%"
+    alt="GitHub Contribution Activity Graph"
+  />
 </p>
 
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:38BDF8,100:6366F1&section=footer"
+    width="100%"
+    alt="Section Divider"
+  />
+</p>
 ## 💬 Favorite Quote
 
 > "Great software isn't built in a day; it's built one commit at a time."
