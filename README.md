@@ -108,31 +108,6 @@
 ---
 
 
-## 👨‍💻 About Me
-
-- 🎓 Software Engineering Student
-- 💻 Passionate about Software Engineering 
-- 🚀 Strong foundation in **Software Engineering** and **Web Development**
-- 🧠 Interested in Object-Oriented Programming and Problem Solving
-- 🌱 Currently learning  **JavaScript**,**Note.js**, and **SQL**
-- 🎯 Goal: Become a Full-Stack Software Engineer
-
----
-
-## 🚀 Tech Stack
-
-### Programming Languages and tools : 
-
-<p>
- <img src="https://skillicons.dev/icons?i=cpp,html,git,github,vscode,css" />
-</p>
-
-### Currently Learning
-
-<p>
-<img src="https://skillicons.dev/icons?i=js,mysql" />
-</p>
-
 ---
 <h3 align="left">Connect with me:</h3>
 <p align="left">
